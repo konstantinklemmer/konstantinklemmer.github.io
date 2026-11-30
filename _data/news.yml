@@ -1,5 +1,9 @@
 items:
 
+  - date: "30/11/2026"
+    text: >-
+      I am hiring two PhD students! Apply for <a href="https://www.findaphd.com/phds/project/moth-casting-ai-x-citizen-science-data-for-spatio-temporal-prediction-of-insect-biodiversity/?p203467">Moth-casting: AI x citizen science data for spatio-temporal prediction of insect biodiversity</a> or <a href="https://www.findaphd.com/phds/project/ocean-embeddings-for-marine-biodiversity-monitoring/?p203479">Ocean embeddings for marine biodiversity monitoring</a>. Deadline: January 12, 2027.
+
   - date: "24/09/2026"
     text: >-
       New <a href="https://arxiv.org/abs/2609.25454">preprint</a> out introducing MIND, a geographic implicit neural representation with adjustable spatial scale, distilled from AlphaEarth, Climplicit, GeoCLIP and SINR. Check out the <a href="https://research.taylorgeospatial.org/mind/">project page</a>!
