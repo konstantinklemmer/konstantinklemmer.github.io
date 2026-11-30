@@ -11,6 +11,18 @@ layout: homepage
     <li><a href="https://www.findaphd.com/phds/project/ocean-embeddings-for-marine-biodiversity-monitoring/?p203479"><strong>Ocean embeddings for marine biodiversity monitoring</strong></a></li>
   </ul>
   <p>The application deadline is <strong>January 12, 2027</strong>. See the linked pages for details and how to apply.</p>
+  <hr/>
+  <p><strong>I am currently hiring PhD students!</strong> I am looking for students interested in geospatial representation learning and foundation models, including:</p>
+  <ul>
+    <li>Self-supervised representation learning and foundation models for large-scale geospatial data</li>
+    <li>Combining approaches from spatial statistics and geography with machine learning methods</li>
+    <li>Geospatial AI applied to real-world problems, from climate change to urban development</li>
+  </ul>
+  <p>Prospective students will work in an interdisciplinary environment that encourages and fosters collaboration across academic domains, with the goal of developing high-impact AI methods designed for and with real-world use cases. Interested students should send the following documents to <a class="email-inline" href="mailto:konstantin.klemmer@ucl.ac.uk"><strong>konstantin.klemmer@ucl.ac.uk</strong></a> using the subject line <em>[UCLCEGE PHD 27]</em> no later than <strong>December 3, 2026</strong> (I will start reviewing applications on November 30):</p>
+  <ol>
+    <li>CV</li>
+    <li>A short research statement</li>
+  </ol>
 </div>
 
 Hi! I'm Konstantin, an Assistant Professor at <a href="https://www.ucl.ac.uk/">UCL</a>, and an AI Researcher at <a href="https://lgnd.io/">LGND</a>. 
