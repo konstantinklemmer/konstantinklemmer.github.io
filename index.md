@@ -5,6 +5,13 @@ layout: homepage
 ## About Me
 
 <div class="hiring-box">
+  <p><strong>I am currently hiring PhD students!</strong> Two fully advertised positions are open:</p>
+  <ul>
+    <li><a href="https://www.findaphd.com/phds/project/moth-casting-ai-x-citizen-science-data-for-spatio-temporal-prediction-of-insect-biodiversity/?p203467"><strong>Moth-casting: AI x citizen science data for spatio-temporal prediction of insect biodiversity</strong></a></li>
+    <li><a href="https://www.findaphd.com/phds/project/ocean-embeddings-for-marine-biodiversity-monitoring/?p203479"><strong>Ocean embeddings for marine biodiversity monitoring</strong></a></li>
+  </ul>
+  <p>The application deadline is <strong>January 12, 2027</strong>. See the linked pages for details and how to apply.</p>
+  <hr/>
   <p><strong>I am currently hiring PhD students!</strong> I am looking for students interested in geospatial representation learning and foundation models, including:</p>
   <ul>
     <li>Self-supervised representation learning and foundation models for large-scale geospatial data</li>
