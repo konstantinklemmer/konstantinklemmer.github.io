@@ -531,24 +531,46 @@ footer {
 }
 
 .hiring-box {
-  font-weight: 600;
   border: 1px solid #043361;
   background: transparent;
-  padding: 16px 20px;
+  padding: 18px 20px 6px;
   border-radius: 12px;
   margin: 28px 0;
-  line-height: 1.4;
+  line-height: 1.45;
 }
 .hiring-box ul,
 .hiring-box ol {
-  margin: 8px 0 14px;
+  margin: 6px 0 10px;
   padding-left: 22px;
 }
+.hiring-box li {
+  margin-bottom: 4px;
+}
 .hiring-box p {
-  margin: 0 0 12px;
+  margin: 0 0 10px;
 }
 .hiring-box em {
   font-style: italic;
+}
+.hiring-box .hiring-title {
+  font-size: 1.15em;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.hiring-box .hiring-intro {
+  margin-bottom: 14px;
+}
+.hiring-box .hiring-option {
+  border-left: 3px solid #043361;
+  padding: 2px 0 2px 14px;
+  margin-bottom: 16px;
+}
+.hiring-box .hiring-option-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.hiring-box .hiring-label {
+  font-weight: 700;
 }
 
 .email-inline {
