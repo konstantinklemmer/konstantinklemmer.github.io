@@ -31,7 +31,7 @@ layout: homepage
   </div>
 </div>
 
-Hi! I'm Konstantin, an Assistant Professor at <a href="https://www.ucl.ac.uk/">UCL</a>, an AI Researcher at <a href="https://lgnd.io/">LGND</a>, and the Model Lead for <a href="https://madewithclay.org/">Clay</a>. 
+Hi! I'm Konstantin, an Assistant Professor at <a href="https://www.ucl.ac.uk/">UCL</a>, an AI Researcher at <a href="https://legend.earth/">LEGEND AI</a>, and the Model Lead for <a href="https://madewithclay.org/">Clay</a>. 
 I build AI methods for better capturing and understanding planet Earth.
 For a recent talk about my work, check the video (MIT LIDS Seminar 2025) below:
 <div class="video-wrap">
