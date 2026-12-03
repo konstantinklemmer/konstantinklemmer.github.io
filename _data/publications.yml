@@ -1,5 +1,14 @@
 main:
 
+  - title: "Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model"
+    authors: Sánchez-Andrade Nuño, B., Mohanty, S. R., Wiesmann, D., Grimshaw, M., Hammer, D., Barrett, S., <b>Klemmer, K.</b>, Cohn, A., Chen, L.
+    conference_short: Preprint
+    conference: Preprint, 2026.
+    pdf: https://arxiv.org/abs/2611.35966
+    code: https://github.com/Clay-foundation/clay-v1.5-paper
+    #bibtex: TODO
+    image: ./assets/img/pub/arxiv26g.png
+
   - title: "LoCA: Enabling Multi-Modality in Geospatial Location Encoders"
     authors: Koromilas, P., Vali, E., Antonopoulos, D., Saka, E., Christofis, D., Bountos, N. I., <b>Klemmer, K.</b>, Papoutsis, I., Panagakis, Y., Nicolaou, M. A.
     conference_short: Preprint
