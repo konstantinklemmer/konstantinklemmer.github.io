@@ -3,7 +3,7 @@
 <h2 style="margin: 60px 0px 10px;">Bio</h2>
 
 I am an Assistant Professor at <a href="https://www.ucl.ac.uk/">UCL</a>, where I am part of the <a href="https://www.ucl.ac.uk/engineering/civil-environmental-geomatic-engineering">Department of Civil, Environmental and Geomatic Engineering</a>, the <a href="https://www.ucl.ac.uk/engineering/research/centres-institutes-and-labs/ucl-centre-artificial-intelligence">UCL AI Centre</a> and the <a href="https://www.ucl.ac.uk/engineering/civil-environmental-geomatic-engineering/groups-centres-and-sections/spacetimelab">UCL SpaceTimeLab</a>. 
-I am also an AI researcher at <a href="https://lgnd.io/">LGND AI</a> and the Model Lead for <a href="https://madewithclay.org/">Clay</a>, an open-source foundation model for Earth observation. 
+I am also an AI researcher at <a href="https://legend.earth/">LEGEND AI</a> and the Model Lead for <a href="https://madewithclay.org/">Clay</a>, an open-source foundation model for Earth observation. 
 My research focuses on the representation of geospatial phenomena in machine learning methods and, more broadly, on statistical machine learning and self-supervised representation learning. 
 Beyond that, I am interested in the application of these methods in urban environments and to tackle climate change. 
 Before my current roles, I was a postdoctoral researcher and research scientist at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-new-england">Microsoft Research</a>.
