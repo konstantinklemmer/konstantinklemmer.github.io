@@ -71,6 +71,12 @@
         </position>
         <br>
         {% endif %}
+        {% if site.affiliation2 %}
+        <position style="font-size:1.10rem;">
+          {% include role-line.html label=site.affiliation2 role=site.affiliation2_role logo=site.affiliation2_logo link=site.affiliation2_link logo_height=site.affiliation2_logo_height %}
+        </position>
+        <br>
+        {% endif %}
         {% if site.email %}
         <email>{{ site.email }}</email>
         {% endif %}
