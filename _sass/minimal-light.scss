@@ -760,3 +760,46 @@ h3.subsection {
   font-size: 1.2rem;
   margin: 24px 0 8px;
 }
+
+/* Group member cards (PhD students) */
+.group-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 14px 0 8px;
+}
+.group-member {
+  width: 150px;
+  text-align: center;
+  line-height: 1.35;
+}
+.group-photo {
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 1px #043361, 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.group-member:hover .group-photo {
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 1px #043361, 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+.group-name {
+  font-weight: 700;
+}
+.group-note {
+  font-size: 0.85em;
+  font-style: italic;
+  opacity: 0.75;
+}
+@media (prefers-color-scheme: dark) {
+  .group-photo,
+  .group-member:hover .group-photo {
+    border-color: #20212b;
+    box-shadow: 0 0 0 1px rgb(62, 183, 240), 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
+}
