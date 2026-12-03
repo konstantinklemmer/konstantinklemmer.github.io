@@ -4,8 +4,17 @@
 
 <h3 class="subsection">PhD students</h3>
 
-<strong>Haoran Zhang</strong> <br/>
-<strong><a href="https://don392.github.io/">Zhicheng Deng</a></strong> <i>(co-advised w/ Tao Cheng)</i>
+<div class="group-grid">
+  <div class="group-member">
+    <img class="group-photo" src="./assets/img/group/haoran-square.jpg" alt="Haoran Zhang" loading="lazy">
+    <div class="group-name">Haoran Zhang</div>
+  </div>
+  <div class="group-member">
+    <a href="https://don392.github.io/"><img class="group-photo" src="./assets/img/group/zhicheng-square.jpg" alt="Zhicheng Deng" loading="lazy"></a>
+    <div class="group-name"><a href="https://don392.github.io/">Zhicheng Deng</a></div>
+    <div class="group-note">co-advised w/ Tao Cheng</div>
+  </div>
+</div>
 
 <h3 class="subsection">Other students & mentees</h3>
 
