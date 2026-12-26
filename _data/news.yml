@@ -1,5 +1,13 @@
 items:
 
+  - date: "26/12/2026"
+    text: >-
+      New <a href="https://arxiv.org/abs/2612.28734">preprint</a> out on geo-localizing street-view images against Earth embedding fields instead of reference image galleries, cutting storage by up to 132x and speeding up search by up to 66x. Code and data are on the <a href="https://zichaozeng.github.io/S2EGL">project page</a>!
+
+  - date: "26/12/2026"
+    text: >-
+      Two papers accepted at ICLR 2027: <a href="https://arxiv.org/abs/2609.25454">MIND</a>, a geographic implicit neural representation with adjustable spatial scale, and <a href="https://arxiv.org/abs/2610.32894">LoCA</a>, which brings multi-modality to geospatial location encoders. Congrats to all co-authors!
+
   - date: "03/12/2026"
     text: >-
       New <a href="https://arxiv.org/abs/2611.35966">preprint</a> out: the technical report for <a href="https://madewithclay.org/">Clay</a> v1.5, our open (Apache-2.0), sensor-agnostic Earth observation foundation model, evaluated on 43 benchmarks. Code and results are on <a href="https://github.com/Clay-foundation/clay-v1.5-paper">Github</a>!
