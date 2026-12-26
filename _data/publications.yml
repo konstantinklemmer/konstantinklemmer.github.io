@@ -1,5 +1,14 @@
 main:
 
+  - title: "Street to Earth: Image Geo-localization with Earth Embedding Fields"
+    authors: Zeng, Z., Liu, J., Wang, X., Cheng, Y., <b>Klemmer, K.</b>, Cheng, T., Haworth, J., Boehm, J.
+    conference_short: Preprint
+    conference: Preprint, 2026.
+    pdf: https://arxiv.org/abs/2612.28734
+    page: https://zichaozeng.github.io/S2EGL
+    #bibtex: TODO
+    image: ./assets/img/pub/arxiv26h.png
+
   - title: "Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model"
     authors: Sánchez-Andrade Nuño, B., Mohanty, S. R., Wiesmann, D., Grimshaw, M., Hammer, D., Barrett, S., <b>Klemmer, K.</b>, Cohn, A., Chen, L.
     conference_short: Preprint
@@ -11,8 +20,8 @@ main:
 
   - title: "LoCA: Enabling Multi-Modality in Geospatial Location Encoders"
     authors: Koromilas, P., Vali, E., Antonopoulos, D., Saka, E., Christofis, D., Bountos, N. I., <b>Klemmer, K.</b>, Papoutsis, I., Panagakis, Y., Nicolaou, M. A.
-    conference_short: Preprint
-    conference: Preprint, 2026.
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
     pdf: https://arxiv.org/abs/2610.32894
     code: https://github.com/eleannavali/LoCA
     #bibtex: TODO
@@ -20,8 +29,8 @@ main:
 
   - title: "MIND the Gap: A Geographic Implicit Neural Representation with Adjustable Spatial Scale"
     authors: Corley, I., Rao, A., Rolf, E., <b>Klemmer, K.</b>, Shelhamer, E., Lehmann, N., Rußwurm, M., Mai, G., Jacobs, N., Kerner, H.
-    conference_short: Preprint
-    conference: Preprint, 2026.
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
     pdf: https://arxiv.org/abs/2609.25454
     code: https://github.com/taylor-geospatial/mind
     page: https://research.taylorgeospatial.org/mind/
